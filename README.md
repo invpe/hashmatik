@@ -92,4 +92,6 @@ Computational power.
 
 --- 
 
+What if every visit was an exchange rather than just consumption?
+
 *Value for value.* 

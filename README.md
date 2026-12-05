@@ -1,52 +1,60 @@
 # HASHMATIK
 
-## Pay with Compute.
+## Value for Value.
 
-**Your website does not have to be free, and money does not have to be the only currency. Computational work can be a means of exchange.**
+**Sharing should not have to be a one-way relationship. Computational resources can become part of a mutual exchange of value.**
 
 ---
 
-## Why should access to your website be free?
+## Sharing goes both ways
 
-Today, you pay for the servers, the electricity, the bandwidth, the infrastructure, the development and the maintenance.
+The Internet was built on sharing.
 
-You invest your time, knowledge and resources into building something valuable.
+Sharing information, knowledge, ideas and resources.
 
-Every day, people visit your website. They consume your resources, access your information and benefit from your work.
+Every website represents someone's contribution to this idea.
 
-But what do you receive in return?
+Behind every page, there are servers, electricity, bandwidth, infrastructure, development and maintenance.
 
-Perhaps nothing.
+Someone invests their time, knowledge and resources into creating something that others can benefit from.
 
-Why have we come to accept this as the default?
+Every day, people visit these websites, explore their content and use their services.
 
-## What if there was another way?
+But what if visitors could also become contributors?
 
-Traditionally, website owners have relied on advertising, subscriptions or the monetization of user data.
+What if sharing could go both ways?
 
-But what if your visitors already has something they could offer in return?
+## A resource we already possess
 
-Something that does not require a credit card, a subscription or the disclosure of personal information.
+Almost every device connected to the Internet has something to offer.
+
+A resource that does not require a credit card, a subscription or the disclosure of personal information.
 
 **Computational power.**
 
-Every computer connected to your website is not only a consumer of resources. It is also a potential contributor.
+Every computer connected to a website is not only a consumer of resources. It is also a potential contributor.
 
-## The principle of reciprocity
+What if visitors could voluntarily share a small portion of their computational resources while enjoying the resources shared with them?
+
+## Computational Reciprocity
 
 Imagine a simple agreement.
 
-You provide access to your website, your data or your services.
+You share your website, your infrastructure, your knowledge and your services.
 
-Your visitors voluntarily contribute a limited amount of computational work in exchange.
+Your visitors share a small portion of their computational resources.
 
-You provide value.
+You contribute something.
 
-They provide value.
+They contribute something.
 
-Then the fundamental principle changes.
+The contribution does not have to be significant. There is no need to measure both sides against a common financial value.
 
-Value no longer flows in only one direction.
+What matters is the principle of reciprocity.
+
+Value flows in both directions.
+
+This is what we call **Computational Reciprocity.**
 
 ## Does it matter who visits your website?
 
@@ -54,25 +62,47 @@ A human. A bot. An AI agent. An automated system.
 
 They all consume resources.
 
-Instead of focusing exclusively on identifying who is accessing your website, perhaps we should focus on the terms under which access is provided.
+But they can also contribute resources.
 
-Computational work is a contribution that can be measured and verified, regardless of who performs it.
+Instead of focusing exclusively on who is visiting a website, perhaps we should consider how visitors can participate in a mutual exchange.
 
-## Freedom to choose
+Computational contribution is not limited to humans.
 
-Pay with Compute is not about making the Internet a paid service.
+Anyone capable of consuming digital resources may also be capable of contributing computational resources.
 
-It is about giving website owners another option for sustaining what they create.
+## The freedom to share
 
-The owner defines the terms of access.
+Sharing only has meaning when it is a conscious choice.
 
-The visitor decides whether to accept them, knowing the purpose, cost and limits of the computational contribution.
+Website owners decide what resources they want to share and under what conditions.
 
-No hidden computation. No unlimited resource consumption. No contribution without explicit consent.
+Visitors decide whether they want to participate, knowing the purpose, extent and potential cost of their contribution.
 
-Both parties participate voluntarily.
+No hidden computation.
 
-That is what makes it an exchange.
+No unlimited resource consumption.
+
+No contribution without explicit consent.
+
+No computation after consent is withdrawn.
+
+The contribution should remain lightweight, transparent and respectful of the visitor's device.
+
+Both sides participate voluntarily.
+
+That is what makes reciprocity possible.
+
+## Beyond technology
+
+Computational Reciprocity is not defined by a particular algorithm, protocol or application.
+
+Technology is simply an enabler.
+
+The underlying idea is universal: resources shared by one participant can be accompanied by resources shared by another.
+
+The objective is not to maximize computational output or extract as much value as possible from every visitor.
+
+The objective is to establish a culture of mutual contribution.
 
 ## A different perspective
 
@@ -90,8 +120,12 @@ But through a resource they already possess.
 
 Computational power.
 
---- 
+---
 
-What if every visit was an exchange rather than just consumption?
+**What if every visit was an exchange rather than just consumption?**
 
-*Value for value.* 
+You share your resources.
+
+Your visitors share theirs.
+
+*Value for Value.*
